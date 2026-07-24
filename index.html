@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodtech — Rastreio de Pedido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div>
+      <h1>🍕 Foodtech</h1>
+      <p>Rastreio de Pedido</p>
+    </div>
+    <div class="ao-vivo">
+      <div class="ponto-verde" id="ponto-ao-vivo"></div>
+      <span>Ao vivo</span>
+    </div>
+  </header>
+  <main>
+    <!-- Busca -->
+    <section class="busca-pedido">
+      <input type="text" id="input-numero" placeholder="Número do pedido (ex: #1042)">
+      <button id="btn-buscar">Rastrear →</button>
+    </section>
+
+    <div id="area-pedido">
+      <div class="estado-vazio">
+        <span class="icone">🔍</span>
+        <h3>Busque seu pedido</h3>
+        <p>Digite o número do pedido acima para acompanhar o rastreio.</p>
+      </div>
+    </div>
+
+    <!-- Toast de Notificação -->
+    <div id="toast" class="toast"></div>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

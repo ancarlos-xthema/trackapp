@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodtech — Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho dashboard-header">
+    <div>
+      <h1>🍕 Foodtech</h1>
+      <p>Painel de Pedidos</p>
+    </div>
+    <button id="btn-novo-pedido" class="btn-primario">+ Novo Pedido</button>
+  </header>
+  <main class="conteudo-dashboard">
+    <section class="metricas">
+      <div class="card-metrica">
+        <span class="numero" id="total-recebidos">0</span>
+        <span class="rotulo">Recebidos</span>
+      </div>
+      <div class="card-metrica">
+        <span class="numero" id="total-preparando">0</span>
+        <span class="rotulo">Preparando</span>
+      </div>
+      <div class="card-metrica">
+        <span class="numero" id="total-entrega">0</span>
+        <span class="rotulo">Em entrega</span>
+      </div>
+      <div class="card-metrica">
+        <span class="numero" id="total-entregues">0</span>
+        <span class="rotulo">Entregues hoje</span>
+      </div>
+    </section>
+    <section class="tabela-pedidos">
+      <h2>Pedidos de hoje</h2>
+      <table id="tabela">
+        <thead>
+          <tr>
+            <th>Nº</th>
+            <th>Cliente</th>
+            <th>Status</th>
+            <th>Última atualização</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="corpo-tabela">
+          <!-- Dados mockados/banco vão aqui -->
+        </tbody>
+      </table>
+    </section>
+    <div id="toast" class="toast"></div>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
